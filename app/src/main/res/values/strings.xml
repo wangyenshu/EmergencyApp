@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Emergency SOS</string>
+    <string name="accessibility_service_description">Monitors volume keys to trigger emergency SMS when pattern is detected.</string>
+</resources>
